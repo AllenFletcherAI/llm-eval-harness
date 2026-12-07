@@ -1,0 +1,9 @@
+# Python & Local Model Artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+models_local/
+data/raw/
+experiments/logs/
+.env
